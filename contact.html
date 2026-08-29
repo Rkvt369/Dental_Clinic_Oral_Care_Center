@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="assets/css/style.css?v=2">
     <link rel="stylesheet" href="assets/css/dark-mode.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
-    <link class="favicon" rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link class="favicon" rel="icon" href="assets/images/logo11.png" type="image/png">
     <script>
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme) {
@@ -49,7 +49,7 @@
         <nav class="navbar navbar-expand-xl">
             <div class="container">
                 <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html">
-                    <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                    <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36" class="rounded-circle">
                     Dental Clinic
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
@@ -61,8 +61,8 @@
                         <li class="nav-item"><a class="nav-link mx-1" href="home-2.html">Home2</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="about.html">About</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="services.html">Services</a></li>
-                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="solutions.html">Treatments</a></li>
+                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a
                                 class="nav-link active border border-primary rounded bg-primary bg-opacity-10 px-3 mx-1"
                                 href="contact.html">Book</a></li>
@@ -101,73 +101,71 @@
         </section>
 
         <!-- Contact Section -->
-        <section class="py-4">
+        <section class="py-5">
             <div class="container">
-                <div class="row g-5">
+                <div class="row g-5 align-items-start">
                     <div class="col-lg-6 text-start">
-                        <h2 class="mb-4 fw-bold">Online <span class="text-gradient">Booking</span></h2>
-                        <p class="text-muted mb-5">Select your dental service, preferred date, and clinician below to reserve your appointment window.</p>
+                        <div class="booking-card-light p-4 p-md-5 rounded-4 shadow-sm border border-secondary">
+                            <h2 class="mb-2 fw-bold">Online <span class="text-gradient">Booking</span></h2>
+                            <p class="text-muted mb-4">Select your dental service, preferred date, and clinician below to reserve your appointment window.</p>
 
-                        <form class="contact-form text-start">
-                            <div class="row g-3">
-                                <div class="col-md-6">
-                                    <label for="firstName" class="form-label text-start d-block">First Name</label>
-                                    <input type="text" class="form-control bg-transparent border-secondary text-body"
-                                        id="firstName" required>
+                            <form class="contact-form text-start">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label text-start d-block">First Name</label>
+                                        <input type="text" class="form-control bg-body border-secondary text-body"
+                                            id="firstName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label text-start d-block">Last Name</label>
+                                        <input type="text" class="form-control bg-body border-secondary text-body"
+                                            id="lastName" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="email" class="form-label text-start d-block">Email Address</label>
+                                        <input type="email" class="form-control bg-body border-secondary text-body"
+                                            id="email" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="serviceType" class="form-label text-start d-block">Service Required</label>
+                                        <select class="form-select bg-body border-secondary text-body" id="serviceType" required>
+                                            <option value="" disabled selected>Choose a service</option>
+                                            <option value="cleaning">Teeth Cleaning</option>
+                                            <option value="fillings">Composite Fillings</option>
+                                            <option value="braces">Invisalign® / Braces</option>
+                                            <option value="whitening">Professional Whitening</option>
+                                            <option value="implants">Dental Implants</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="bookingDate" class="form-label text-start d-block">Preferred Date</label>
+                                        <input type="date" class="form-control bg-body border-secondary text-body"
+                                            id="bookingDate" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="preferredDentist" class="form-label text-start d-block">Preferred Dentist</label>
+                                        <select class="form-select bg-body border-secondary text-body" id="preferredDentist" required>
+                                            <option value="any" selected>No Preference (First Available)</option>
+                                            <option value="dr-sarah-jenkins">Dr. Sarah Jenkins (Cosmetic Dentistry)</option>
+                                            <option value="dr-marcus-vance">Dr. Marcus Vance (Oral Surgery & Implants)</option>
+                                            <option value="dr-alicia-torres">Dr. Alicia Torres (Pediatric Dentistry)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label text-start d-block">Additional Information (Symptom details, etc.)</label>
+                                        <textarea class="form-control bg-body border-secondary text-body"
+                                            id="message" rows="4"></textarea>
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <button type="submit" class="btn btn-primary-custom w-100 py-3">Book My Appointment</button>
+                                    </div>
                                 </div>
-                                <div class="col-md-6">
-                                    <label for="lastName" class="form-label text-start d-block">Last Name</label>
-                                    <input type="text" class="form-control bg-transparent border-secondary text-body"
-                                        id="lastName" required>
-                                </div>
-                                <div class="col-12">
-                                    <label for="email" class="form-label text-start d-block">Email Address</label>
-                                    <input type="email" class="form-control bg-transparent border-secondary text-body"
-                                        id="email" required>
-                                </div>
-                                <div class="col-md-6">
-                                    <label for="serviceType" class="form-label text-start d-block">Service Required</label>
-                                    <select class="form-select bg-transparent border-secondary text-body" id="serviceType" required>
-                                        <option value="" disabled selected class="bg-dark text-white">Choose a service</option>
-                                        <option value="cleaning" class="bg-dark text-white">Teeth Cleaning</option>
-                                        <option value="fillings" class="bg-dark text-white">Composite Fillings</option>
-                                        <option value="braces" class="bg-dark text-white">Invisalign® / Braces</option>
-                                        <option value="whitening" class="bg-dark text-white">Professional Whitening</option>
-                                        <option value="implants" class="bg-dark text-white">Dental Implants</option>
-                                    </select>
-                                </div>
-                                <div class="col-md-6">
-                                    <label for="bookingDate" class="form-label text-start d-block">Preferred Date</label>
-                                    <input type="date" class="form-control bg-transparent border-secondary text-body"
-                                        id="bookingDate" required>
-                                </div>
-                                <div class="col-12">
-                                    <label for="preferredDentist" class="form-label text-start d-block">Preferred Dentist</label>
-                                    <select class="form-select bg-transparent border-secondary text-body" id="preferredDentist" required>
-                                        <option value="any" selected class="bg-dark text-white">No Preference (First Available)</option>
-                                        <option value="dr-sarah-jenkins" class="bg-dark text-white">Dr. Sarah Jenkins (Cosmetic Dentistry)</option>
-                                        <option value="dr-marcus-vance" class="bg-dark text-white">Dr. Marcus Vance (Oral Surgery & Implants)</option>
-                                        <option value="dr-alicia-torres" class="bg-dark text-white">Dr. Alicia Torres (Pediatric Dentistry)</option>
-                                    </select>
-                                </div>
-                                <div class="col-12">
-                                    <label for="message" class="form-label text-start d-block">Additional Information (Symptom details, etc.)</label>
-                                    <textarea class="form-control bg-transparent border-secondary text-body"
-                                        id="message" rows="4"></textarea>
-                                </div>
-                                <div class="col-12 mt-4">
-                                    <button type="submit" class="btn btn-primary-custom w-100 py-3">Book My Appointment</button>
-                                </div>
-                            </div>
-                        </form>
+                            </form>
+                        </div>
                     </div>
-
-                    <div class="col-lg-6 text-start">
-                        <h2 class="mb-4 fw-bold">Contact <span class="text-gradient">Information</span></h2>
-                        <p class="text-muted mb-5">Have urgent tooth pain or questions? Please contact our reception desk directly.</p>
-
+                    <div class="col-lg-6 text-start pt-lg-4">
                         <div
-                            class="d-flex align-items-center mb-4 p-4 border border-secondary rounded bg-body-tertiary">
+                            class="d-flex align-items-center mb-4 p-4 border border-secondary rounded-4 bg-subtle-accent">
                             <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle me-4">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
                                     class="bi bi-geo-alt" viewBox="0 0 16 16">
@@ -178,12 +176,12 @@
                             </div>
                             <div class="flex-grow-1 text-start">
                                 <h5 class="mb-1">Clinic Location</h5>
-                                <p class="mb-0 text-muted d-inline-block" dir="ltr">123 Oral Care Boulevard, Dental Suite 400, San Francisco, CA 94105</p>
+                                <p class="mb-0 text-muted" dir="ltr">123 Oral Care Boulevard, Dental Suite 400, San Francisco, CA 94105</p>
                             </div>
                         </div>
 
                         <div
-                            class="d-flex align-items-center mb-4 p-4 border border-secondary rounded bg-body-tertiary">
+                            class="d-flex align-items-center mb-4 p-4 border border-secondary rounded-4 bg-body-tertiary">
                             <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle me-4">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
                                     class="bi bi-envelope" viewBox="0 0 16 16">
@@ -193,12 +191,13 @@
                             </div>
                             <div class="flex-grow-1 text-start">
                                 <h5 class="mb-1">Email Reception</h5>
-                                <p class="mb-0 text-muted d-inline-block" dir="ltr">info@oralcareclinic.com</p>
+                                <p class="mb-0 text-muted" dir="ltr">info@oralcareclinic.com</p>
+                                <small class="text-muted opacity-75">Support &amp; General Inquiries (24h response)</small>
                             </div>
                         </div>
 
                         <div
-                            class="d-flex align-items-center mb-4 p-4 border border-secondary rounded bg-body-tertiary">
+                            class="d-flex align-items-center mb-4 p-4 border border-secondary rounded-4 bg-body-tertiary">
                             <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle me-4">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
                                     class="bi bi-telephone" viewBox="0 0 16 16">
@@ -208,11 +207,12 @@
                             </div>
                             <div class="flex-grow-1 text-start">
                                 <h5 class="mb-1">Call Booking Desk</h5>
-                                <p class="mb-0 text-muted d-inline-block" dir="ltr">+1 (555) 987-6543</p>
+                                <p class="mb-0 text-muted" dir="ltr">+1 (555) 987-6543</p>
+                                <small class="text-muted opacity-75">Emergency &amp; Appointments (Mon-Sat 8am-6pm)</small>
                             </div>
                         </div>
 
-                        <div class="d-flex align-items-center p-4 border border-secondary rounded bg-body-tertiary">
+                        <div class="d-flex align-items-center p-4 border border-secondary rounded-4 bg-body-tertiary">
                             <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle me-4">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
                                     class="bi bi-share" viewBox="0 0 16 16">
@@ -221,8 +221,8 @@
                                 </svg>
                             </div>
                             <div class="flex-grow-1 text-start">
-                                <h5 class="mb-2">Follow Clinic</h5>
-                                <div class="d-flex gap-3 justify-content-start">
+                                <h5 class="mb-1">Follow Clinic</h5>
+                                <div class="d-flex gap-3 justify-content-start align-items-center mt-1">
                                     <a href="#" class="text-muted text-primary-hover social-icon-hover" title="X (Twitter)">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
                                             fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
@@ -251,8 +251,8 @@
                                                 d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
                                         </svg>
                                     </a>
-
                                 </div>
+                                <small class="text-muted opacity-75">Oral health tips, updates &amp; announcements</small>
                             </div>
                         </div>
                     </div>
@@ -279,7 +279,7 @@
                 <div class="col-lg-4 col-md-6">
                     <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html"
                         style="padding: 0;">
-                        <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                        <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36" class="rounded-circle">
                         Dental Clinic
                     </a>
                     <p class="text-muted pe-lg-4 mb-4">Premium dental clinic and comprehensive oral care center dedicated to healthy smiles for the whole family.</p>

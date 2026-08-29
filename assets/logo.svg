@@ -1,22 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="512"
-     height="512"
-     viewBox="0 0 512 512">
-
-    <defs>
-        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#0d9488"/>
-            <stop offset="100%" stop-color="#0ea5e9"/>
-        </linearGradient>
-    </defs>
-
-    <!-- Stylized Tooth Path inside a gentle medical circle/shield -->
-    <circle cx="256" cy="256" r="220" fill="none" stroke="url(#grad)" stroke-width="22" stroke-dasharray="10 15" />
-    
-    <!-- Tooth path -->
-    <path d="M256,100 C200,100 160,130 160,195 C160,250 180,310 195,350 C210,390 225,412 235,412 C245,412 250,400 256,380 C262,400 267,412 277,412 C287,412 302,390 317,350 C332,310 352,250 352,195 C352,130 312,100 256,100 Z" 
-          fill="url(#grad)" />
-    <!-- Light Reflection on Tooth -->
-    <path d="M190,180 C190,140 215,120 250,120" 
-          fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 500" width="100%" height="100%">
+    <image href="images/logo11.png" xlink:href="images/logo11.png" width="500" height="500" />
 </svg>

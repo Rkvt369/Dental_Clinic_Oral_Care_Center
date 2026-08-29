@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="assets/css/style.css?v=2">
     <link rel="stylesheet" href="assets/css/dark-mode.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
-    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/logo11.png" type="image/png">
     <script>
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme) {
@@ -170,7 +170,8 @@
         <nav class="navbar navbar-expand-xl">
             <div class="container">
                 <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html">
-                    <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                    <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36"
+                        class="rounded-circle">
                     Dental Clinic
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
@@ -184,8 +185,8 @@
                         <li class="nav-item"><a class="nav-link mx-1" href="home-2.html">Home2</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="about.html">About</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="services.html">Services</a></li>
-                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="solutions.html">Treatments</a></li>
+                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="contact.html">Book</a></li>
                     </ul>
                     <div class="d-flex gap-2 align-items-stretch">
@@ -214,7 +215,7 @@
     <main>
         <!-- Section: Hero Banner -->
         <section class="hero-section text-center position-relative text-white"
-            style="background-image: url('assets/images/home-hero-bg.png'); background-size: cover; background-position: center;">
+            style="background-image: url('assets/images/home-hero-dental.jpg'); background-size: cover; background-position: center;">
             <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-75"></div>
             <div class="container position-relative z-1">
                 <h1 class="mb-4">Premium & Personalized <span class="text-gradient">Oral Care Services</span></h1>
@@ -330,11 +331,12 @@
         </section>
 
         <!-- Section: Why Choose Us -->
-        <section class="py-4 bg-body-surface glass-panel mx-3 mx-lg-5 mb-4 p-5">
+        <section class="py-5">
             <div class="container text-center">
-                <h2 class="mb-5 text-center fw-bold">Why <span class="text-gradient">Choose Us</span></h2>
-                <p class="lead mb-5">We provide clinical excellence and compassionate, patient-first dental care.
-                </p> <!-- Why Choose Us Image Banner -->
+                <h2 class="mb-2 text-center fw-bold">Why <span class="text-gradient">Choose Us</span></h2>
+                <p class="section-subheading text-center">We provide clinical excellence and compassionate,
+                    patient-first dental care.</p>
+                <!-- Why Choose Us Image Banner -->
                 <div class="mb-5">
                     <img src="assets/images/dental-clinic-team.png" alt="Expert Dental Team"
                         class="img-fluid rounded-4 shadow-lg border border-secondary w-100"
@@ -379,90 +381,114 @@
         </section>
 
         <!-- Section: Dental Specializations -->
-        <section class="py-4 mb-4">
+        <section class="py-5">
             <div class="container text-center">
-                <h2 class="mb-5 text-center fw-bold">Our <span class="text-gradient">Dental Specializations</span></h2>
-                <!-- Specializations Visual Grid -->
-                <div class="row g-3 mb-5">
-                    <div class="col-md-4">
-                        <div class="position-relative overflow-hidden rounded-4 shadow network-badge"
-                            style="cursor:default;">
-                            <img src="assets/images/invisalign-braces.png" alt="Orthodontics" class="w-100"
-                                style="height: 200px; object-fit: cover; display:block;">
-                            <div class="position-absolute bottom-0 start-0 w-100 p-3"
-                                style="background: linear-gradient(transparent, rgba(0,0,0,0.75));">
-                                <span class="badge bg-primary fs-6">Orthodontics</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="position-relative overflow-hidden rounded-4 shadow network-badge"
-                            style="cursor:default;">
-                            <img src="assets/images/porcelain-veneers.png" alt="Cosmetic Care" class="w-100"
-                                style="height: 200px; object-fit: cover; display:block;">
-                            <div class="position-absolute bottom-0 start-0 w-100 p-3"
-                                style="background: linear-gradient(transparent, rgba(0,0,0,0.75));">
-                                <span class="badge bg-success fs-6">Cosmetic Care</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="position-relative overflow-hidden rounded-4 shadow network-badge"
-                            style="cursor:default;">
-                            <img src="assets/images/pediatric-dental.png" alt="Pediatric Care" class="w-100"
-                                style="height: 200px; object-fit: cover; display:block;">
-                            <div class="position-absolute bottom-0 start-0 w-100 p-3"
-                                style="background: linear-gradient(transparent, rgba(0,0,0,0.75));">
-                                <span class="badge bg-info fs-6">Pediatric Care</span>
-                            </div>
-                        </div>
-                    </div>
+                <h2 class="mb-2 text-center fw-bold">Our <span class="text-gradient">Dental Specializations</span></h2>
+                <p class="section-subheading text-center">Advanced clinical departments dedicated to specialized oral
+                    health procedures.</p>
+                <!-- Specializations Filter Tabs directly below heading -->
+                <div class="d-flex justify-content-center gap-2 gap-md-3 flex-wrap mb-4">
+                    <span class="badge bg-primary px-3 py-2 fs-6 rounded-pill">General Dentistry</span>
+                    <span
+                        class="badge border border-primary text-primary bg-primary bg-opacity-10 px-3 py-2 fs-6 rounded-pill">Cosmetic
+                        Care</span>
+                    <span
+                        class="badge border border-primary text-primary bg-primary bg-opacity-10 px-3 py-2 fs-6 rounded-pill">Orthodontics</span>
+                    <span
+                        class="badge border border-primary text-primary bg-primary bg-opacity-10 px-3 py-2 fs-6 rounded-pill">Pediatric
+                        Care</span>
+                    <span
+                        class="badge border border-primary text-primary bg-primary bg-opacity-10 px-3 py-2 fs-6 rounded-pill">Implantology</span>
                 </div>
-                <div class="d-flex justify-content-center gap-4 flex-wrap">
-                    <span class="badge bg-secondary p-3 fs-6 network-badge">General Dentistry</span>
-                    <span class="badge bg-secondary p-3 fs-6 network-badge">Cosmetic Care</span>
-                    <span class="badge bg-secondary p-3 fs-6 network-badge">Orthodontics</span>
-                    <span class="badge bg-secondary p-3 fs-6 network-badge">Pediatric Care</span>
-                    <span class="badge bg-secondary p-3 fs-6 network-badge">Implantology</span>
+                <!-- Specializations Visual Grid -->
+                <div class="row g-4 text-center">
+                    <div class="col-md-4">
+                        <div class="position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                            <img src="assets/images/invisalign-braces.png" alt="Orthodontics" class="w-100"
+                                style="height: 220px; object-fit: cover; display:block;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 text-start"
+                                style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <span class="badge bg-primary fs-6 mb-1">Orthodontics</span>
+                                <p class="text-white-50 small mb-0">Clear aligners & precision braces</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                            <img src="assets/images/porcelain-veneers.png" alt="Cosmetic Care" class="w-100"
+                                style="height: 220px; object-fit: cover; display:block;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 text-start"
+                                style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <span class="badge bg-primary fs-6 mb-1">Cosmetic Care</span>
+                                <p class="text-white-50 small mb-0">Veneers & laser teeth whitening</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                            <img src="assets/images/pediatric-dental.png" alt="Pediatric Care" class="w-100"
+                                style="height: 220px; object-fit: cover; display:block;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 text-start"
+                                style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <span class="badge bg-primary fs-6 mb-1">Pediatric Care</span>
+                                <p class="text-white-50 small mb-0">Gentle children's preventative care</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Section: Patients We Treat -->
-        <section class="py-4 mb-4 bg-body-tertiary">
+        <section class="py-5 bg-body-tertiary">
             <div class="container text-center">
-                <h2 class="mb-5 text-center fw-bold">Patients <span class="text-gradient">We Treat</span></h2>
-                <p class="text-muted mb-5 mx-auto" style="max-width: 700px;">We specialize in offering customized oral
-                    healthcare pathways designed for different patient demographics.</p>
+                <h2 class="mb-2 text-center fw-bold">Patients <span class="text-gradient">We Treat</span></h2>
+                <p class="section-subheading text-center">Customized oral healthcare pathways designed for every stage
+                    of life.</p>
                 <div class="row g-4 justify-content-center">
-                    <div class="col-6 col-md-4 col-lg-2">
-                        <div
-                            class="p-3 border border-secondary rounded text-center h-100 industry-card bg-body-surface">
-                            <div class="industry-title mb-0 fw-semibold text-muted fs-5">Pediatrics</div>
+                    <div class="col-6 col-md-4 col-lg-2-4">
+                        <div class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4">
+                            <img src="assets/images/Pediatrics.jfif" alt="Pediatrics" class="card-img-top"
+                                style="height: 140px; object-fit: cover;">
+                            <div class="p-3 text-center">
+                                <h6 class="fw-bold mb-0 text-primary">Pediatrics</h6>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-6 col-md-4 col-lg-2">
-                        <div
-                            class="p-3 border border-secondary rounded text-center h-100 industry-card bg-body-surface">
-                            <div class="industry-title mb-0 fw-semibold text-muted fs-5">Teen Care</div>
+                    <div class="col-6 col-md-4 col-lg-2-4">
+                        <div class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4">
+                            <img src="assets/images/TeenCare.jfif" alt="Teen Care" class="card-img-top"
+                                style="height: 140px; object-fit: cover;">
+                            <div class="p-3 text-center">
+                                <h6 class="fw-bold mb-0 text-primary">Teen Care</h6>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-6 col-md-4 col-lg-2">
-                        <div
-                            class="p-3 border border-secondary rounded text-center h-100 industry-card bg-body-surface">
-                            <div class="industry-title mb-0 fw-semibold text-muted fs-5">Adults</div>
+                    <div class="col-6 col-md-4 col-lg-2-4">
+                        <div class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4">
+                            <img src="assets/images/Adults.jfif" alt="Adults" class="card-img-top"
+                                style="height: 140px; object-fit: cover;">
+                            <div class="p-3 text-center">
+                                <h6 class="fw-bold mb-0 text-primary">Adults</h6>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-6 col-md-4 col-lg-2">
-                        <div
-                            class="p-3 border border-secondary rounded text-center h-100 industry-card bg-body-surface">
-                            <div class="industry-title mb-0 fw-semibold text-muted fs-5">Seniors</div>
+                    <div class="col-6 col-md-4 col-lg-2-4">
+                        <div class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4">
+                            <img src="assets/images/Seniors.jfif" alt="Seniors" class="card-img-top"
+                                style="height: 140px; object-fit: cover;">
+                            <div class="p-3 text-center">
+                                <h6 class="fw-bold mb-0 text-primary">Seniors</h6>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-6 col-md-4 col-lg-2">
-                        <div
-                            class="p-3 border border-secondary rounded text-center h-100 industry-card bg-body-surface">
-                            <div class="industry-title mb-0 fw-semibold text-muted fs-5">Cosmetics</div>
+                    <div class="col-6 col-md-4 col-lg-2-4">
+                        <div class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4">
+                            <img src="assets/images/Cosmetics.jfif" alt="Cosmetics" class="card-img-top"
+                                style="height: 140px; object-fit: cover;">
+                            <div class="p-3 text-center">
+                                <h6 class="fw-bold mb-0 text-primary">Cosmetics</h6>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -482,8 +508,8 @@
                     <!-- Case Study 1 -->
                     <div class="col-md-4">
                         <div class="card h-100 border-secondary bg-body-surface overflow-hidden p-0">
-                            <img src="assets/images/dental-implant.png" alt="Full Mouth Restoration"
-                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <img src="assets/images/restoration.jfif" alt="Full Mouth Restoration" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
                             <div class="p-4">
                                 <div class="d-flex justify-content-between align-items-center mb-3">
                                     <span
@@ -516,8 +542,8 @@
                     <!-- Case Study 3 -->
                     <div class="col-md-4">
                         <div class="card h-100 border-secondary bg-body-surface overflow-hidden p-0">
-                            <img src="assets/images/invisalign-braces.png" alt="Clear Aligner Therapy"
-                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <img src="assets/images/Aligner.jfif" alt="Clear Aligner Therapy" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
                             <div class="p-4">
                                 <div class="d-flex justify-content-between align-items-center mb-3">
                                     <span
@@ -533,7 +559,7 @@
                     <!-- Case Study 4 -->
                     <div class="col-md-4">
                         <div class="card h-100 border-secondary bg-body-surface overflow-hidden p-0">
-                            <img src="assets/images/porcelain-veneers.png" alt="Deep Decay Therapy" class="card-img-top"
+                            <img src="assets/images/decaytreat.jfif" alt="Deep Decay Therapy" class="card-img-top"
                                 style="height: 180px; object-fit: cover;">
                             <div class="p-4">
                                 <div class="d-flex justify-content-between align-items-center mb-3">
@@ -550,8 +576,8 @@
                     <!-- Case Study 5 -->
                     <div class="col-md-4">
                         <div class="card h-100 border-secondary bg-body-surface overflow-hidden p-0">
-                            <img src="assets/images/pediatric-dental.png" alt="Preventative Sealants"
-                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <img src="assets/images/preventive.jfif" alt="Preventative Sealants" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
                             <div class="p-4">
                                 <div class="d-flex justify-content-between align-items-center mb-3">
                                     <span
@@ -567,8 +593,8 @@
                     <!-- Case Study 6 -->
                     <div class="col-md-4">
                         <div class="card h-100 border-secondary bg-body-surface overflow-hidden p-0">
-                            <img src="assets/images/dental-sterilization.png" alt="Wisdom Teeth Care"
-                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <img src="assets/images/Wisdom.jfif" alt="Wisdom Teeth Care" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
                             <div class="p-4">
                                 <div class="d-flex justify-content-between align-items-center mb-3">
                                     <span class="badge bg-danger bg-opacity-10 text-danger border border-danger">Oral
@@ -589,10 +615,12 @@
 
 
         <!-- Section: Clinic Highlights -->
-        <section class="py-4 mb-4 glass-panel mx-3 mx-lg-5 p-5">
+        <section class="py-5 bg-body-surface">
             <div class="container text-center">
-                <h2 class="mb-5 text-center fw-bold">Our Clinic <span class="text-gradient">Highlights</span></h2>
-                <div class="row g-4 align-items-center mb-4">
+                <h2 class="mb-2 text-center fw-bold">Our Clinic <span class="text-gradient">Highlights</span></h2>
+                <p class="section-subheading text-center">Cutting-edge technology and clinical standards for your
+                    comfort.</p>
+                <div class="row g-5 align-items-center mt-2 text-start">
                     <div class="col-lg-6">
                         <img src="assets/images/dental-patient-care.png" alt="Comfortable Patient Experience"
                             class="img-fluid rounded-4 shadow border border-secondary w-100"
@@ -739,7 +767,8 @@
                 <div class="col-lg-4 col-md-6">
                     <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html"
                         style="padding: 0;">
-                        <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                        <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36"
+                            class="rounded-circle">
                         Dental Clinic
                     </a>
                     <p class="text-muted pe-lg-4 mb-4">Premium dental clinic and comprehensive oral care center

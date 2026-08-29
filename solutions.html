@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="assets/css/style.css?v=2">
     <link rel="stylesheet" href="assets/css/dark-mode.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
-    <link class="favicon" rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link class="favicon" rel="icon" href="assets/images/logo11.png" type="image/png">
     <script>
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme) {
@@ -40,7 +40,8 @@
         <nav class="navbar navbar-expand-xl">
             <div class="container">
                 <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html">
-                    <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                    <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36"
+                        class="rounded-circle">
                     Dental Clinic
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
@@ -52,10 +53,10 @@
                         <li class="nav-item"><a class="nav-link mx-1" href="home-2.html">Home2</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="about.html">About</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="services.html">Services</a></li>
-                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a
                                 class="nav-link active border border-primary rounded bg-primary bg-opacity-10 px-3 mx-1"
                                 href="solutions.html">Treatments</a></li>
+                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="contact.html">Book</a></li>
                     </ul>
                     <div class="d-flex gap-2 align-items-stretch">
@@ -87,123 +88,150 @@
             <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-75"></div>
             <div class="container position-relative z-1">
                 <h1 class="mb-4">Specialized <span class="text-gradient">Treatments</span></h1>
-                <p class="lead mx-auto mb-5">Providing advanced, highly customized clinical dental solutions for your entire family.</p>
+                <p class="lead mx-auto mb-5">Providing advanced, highly customized clinical dental solutions for your
+                    entire family.</p>
             </div>
         </section>
 
-        <!-- Sections outline based on specs -->
-        <section class="py-4 bg-body-tertiary">
+        <!-- Treatment Catalog Section -->
+        <section class="py-5 bg-body-tertiary">
             <div class="container">
-                <h2 class="mb-5 text-center fw-bold">Treatment <span class="text-gradient">Catalog</span></h2>
+                <h2 class="mb-2 text-center fw-bold">Treatment <span class="text-gradient">Catalog</span></h2>
+                <p class="section-subheading text-center">Comprehensive directory of clinical procedures, cosmetic smile
+                    designs, and surgical care.</p>
                 <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
                     <!-- Card 1 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-rocket-takeoff fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/pediatric-dental.png" alt="Pediatric Dentistry" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i class="bi bi-heart-pulse-fill me-2"></i>Pediatric
+                                    Dentistry</h4>
+                                <p class="text-muted small flex-grow-1">Gentle, child-friendly checkups, cleanings, and
+                                    sealants to build healthy oral care habits early.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Pediatric Dentistry</h4>
-                            <p class="text-muted flex-grow-1">Gentle, child-friendly checkups, cleanings, and sealants to build healthy oral care habits early.</p>
                         </div>
                     </div>
                     <!-- Card 2 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-building fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/porcelain-veneers.png" alt="Cosmetic Veneers" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i class="bi bi-stars me-2"></i>Cosmetic Veneers</h4>
+                                <p class="text-muted small flex-grow-1">Custom-shaped porcelain shells designed to cover
+                                    the front surface of teeth for stunning makeovers.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Cosmetic Veneers</h4>
-                            <p class="text-muted flex-grow-1">Custom-shaped porcelain shells designed to cover the front surface of teeth for stunning makeovers.</p>
                         </div>
                     </div>
                     <!-- Card 3 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-currency-bitcoin fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/card-composite-fillings.jpg" alt="Dental Implants"
+                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i class="bi bi-shield-check me-2"></i>Dental
+                                    Implants</h4>
+                                <p class="text-muted small flex-grow-1">Permanent, biocompatible titanium screw
+                                    solutions to securely restore missing teeth roots and crowns.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Dental Implants</h4>
-                            <p class="text-muted flex-grow-1">Permanent, biocompatible titanium screw solutions to securely restore missing teeth roots and crowns.</p>
                         </div>
                     </div>
                     <!-- Card 4 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-images fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/teeth-whitening.png" alt="Professional Whitening"
+                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i
+                                        class="bi bi-brightness-high-fill me-2"></i>Professional Whitening</h4>
+                                <p class="text-muted small flex-grow-1">Cold-light dental bleaching therapies designed
+                                    to lift stubborn yellow stains and restore brightness safely.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Professional Whitening</h4>
-                            <p class="text-muted flex-grow-1">Cold-light dental bleaching therapies designed to lift stubborn yellow stains and restore brightness safely.</p>
                         </div>
                     </div>
                     <!-- Card 5 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-people fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/invisalign-braces.png" alt="Invisalign® Aligners"
+                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i
+                                        class="bi bi-grid-3x3-gap-fill me-2"></i>Invisalign® Aligners</h4>
+                                <p class="text-muted small flex-grow-1">Clear, removable plastic orthodontic aligners to
+                                    straighten teeth comfortably without metal wires.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Invisalign® Aligners</h4>
-                            <p class="text-muted flex-grow-1">Clear, removable plastic orthodontic aligners to straighten teeth comfortably without metal wires.</p>
                         </div>
                     </div>
                     <!-- Card 6 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-box-seam fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/dental-implant.png" alt="Root Canal Therapy" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i class="bi bi-activity me-2"></i>Root Canal Therapy
+                                </h4>
+                                <p class="text-muted small flex-grow-1">Preserving deeply decayed teeth by cleaning and
+                                    sterilizing infected internal pulp chambers painlessly.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Root Canal Therapy</h4>
-                            <p class="text-muted flex-grow-1">Preserving deeply decayed teeth by cleaning and sterilizing infected internal pulp chambers painlessly.</p>
                         </div>
                     </div>
                     <!-- Card 7 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-heart-pulse fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/pediatricdental.jfif" alt="Periodontal Therapy" class="card-img-top"
+                                style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i class="bi bi-bandaid-fill me-2"></i>Periodontal
+                                    Therapy</h4>
+                                <p class="text-muted small flex-grow-1">Laser-assisted gum therapies to treat active
+                                    gingivitis, restore gum attachment, and prevent decay.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Periodontal Therapy</h4>
-                            <p class="text-muted flex-grow-1">Laser-assisted gum therapies to treat active gingivitis, restore gum attachment, and prevent decay.</p>
                         </div>
                     </div>
                     <!-- Card 8 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-bank fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/dental-patient-care.png" alt="Emergency Dentistry"
+                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i class="bi bi-telephone-fill me-2"></i>Emergency
+                                    Dentistry</h4>
+                                <p class="text-muted small flex-grow-1">Immediate diagnostic relief for severe dental
+                                    trauma, broken teeth, toothaches, or lost crowns.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Emergency Dentistry</h4>
-                            <p class="text-muted flex-grow-1">Immediate diagnostic relief for severe dental trauma, broken teeth, toothaches, or lost crowns.</p>
                         </div>
                     </div>
                     <!-- Card 9 -->
                     <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-house fs-1 text-primary"></i>
+                        <div
+                            class="card h-100 border-secondary bg-body-surface overflow-hidden shadow-sm rounded-4 text-center">
+                            <img src="assets/images/card-toddler-dental.jpg" alt="Composite Fillings"
+                                class="card-img-top" style="height: 180px; object-fit: cover;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <h4 class="text-primary mb-2 fs-5"><i class="bi bi-patch-check-fill me-2"></i>Composite
+                                    Fillings</h4>
+                                <p class="text-muted small flex-grow-1">Natural, tooth-colored resin restorations to
+                                    repair cavities, wear, and structural tooth damage seamlessly.</p>
+                                <a href="contact.html" class="btn btn-primary-custom btn-sm mt-3">Book Treatment</a>
                             </div>
-                            <h4 class="text-primary mb-3">Composite Fillings</h4>
-                            <p class="text-muted flex-grow-1">Natural, tooth-colored resin restorations to repair cavities, wear, and structural tooth damage seamlessly.</p>
-                        </div>
-                    </div>
-                    <!-- Card 10 -->
-                    <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-controller fs-1 text-primary"></i>
-                            </div>
-                            <h4 class="text-primary mb-3">Sedation Options</h4>
-                            <p class="text-muted flex-grow-1">Safe nitrous oxide (laughing gas) and oral sedation choices to ensure highly dental-anxious patient comfort.</p>
-                        </div>
-                    </div>
-                    <!-- Card 11 -->
-                    <div class="col">
-                        <div class="service-card text-center d-flex flex-column h-100 position-relative p-4">
-                            <div class="mb-4">
-                                <i class="bi bi-gear fs-1 text-primary"></i>
-                            </div>
-                            <h4 class="text-primary mb-3">Family Dental Plans</h4>
-                            <p class="text-muted flex-grow-1">Bespoke preventative maintenance programs customized dynamically for toddlers, teens, adults, and seniors.</p>
                         </div>
                     </div>
                 </div>
@@ -220,9 +248,12 @@
                     </div>
                     <div class="position-relative" style="z-index: 1;">
                         <i class="bi bi-shield-check text-primary mb-3 d-block" style="font-size: 3.5rem;"></i>
-                        <h2 class="mb-3 fw-bold">Healthcare-Grade <span class="text-gradient">Sterilization & Safety</span></h2>
+                        <h2 class="mb-3 fw-bold">Healthcare-Grade <span class="text-gradient">Sterilization &
+                                Safety</span></h2>
                         <p class="text-muted mx-auto" style="max-width: 800px; font-size: 1.1rem;">
-                            Every single treatment we deliver follows strict CDC, OSHA, and ADA standards to guarantee patient protection. We utilize vacuum autoclave sterilization, surgical-grade indicators, and computerized local anesthesia to ensure a highly safe and painless clinical experience.
+                            Every single treatment we deliver follows strict CDC, OSHA, and ADA standards to guarantee
+                            patient protection. We utilize vacuum autoclave sterilization, surgical-grade indicators,
+                            and computerized local anesthesia to ensure a highly safe and painless clinical experience.
                         </p>
                     </div>
                 </div>
@@ -236,10 +267,12 @@
                 <div class="col-lg-4 col-md-6">
                     <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html"
                         style="padding: 0;">
-                        <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                        <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36"
+                            class="rounded-circle">
                         Dental Clinic
                     </a>
-                    <p class="text-muted pe-lg-4 mb-4">Premium dental clinic and comprehensive oral care center dedicated to healthy smiles for the whole family.</p>
+                    <p class="text-muted pe-lg-4 mb-4">Premium dental clinic and comprehensive oral care center
+                        dedicated to healthy smiles for the whole family.</p>
                     <div class="d-flex gap-3">
                         <a href="#"
                             class="btn btn-outline-custom rounded-circle p-2 d-flex align-items-center justify-content-center"
@@ -295,7 +328,8 @@
                 </div>
                 <div class="col-lg-4 col-md-12">
                     <h5 class="footer-heading">Stay Updated</h5>
-                    <p class="text-muted mb-3">Subscribe to our newsletter for oral health tips, promotions, and clinic updates.</p>
+                    <p class="text-muted mb-3">Subscribe to our newsletter for oral health tips, promotions, and clinic
+                        updates.</p>
                     <form class="d-flex gap-2">
                         <input type="email" class="form-control bg-transparent border-secondary"
                             placeholder="Enter email" aria-label="Email" required>

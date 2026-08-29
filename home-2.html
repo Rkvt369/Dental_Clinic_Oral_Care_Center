@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="assets/css/style.css?v=2">
     <link rel="stylesheet" href="assets/css/dark-mode.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
-    <link class="brand-logo-icon" rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link class="brand-logo-icon" rel="icon" href="assets/images/logo11.png" type="image/png">
     <script>
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme) {
@@ -42,7 +42,7 @@
         <nav class="navbar navbar-expand-xl">
             <div class="container position-relative z-1 text-white">
                 <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html">
-                    <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                    <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36" class="rounded-circle">
                     Dental Clinic
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
@@ -56,8 +56,8 @@
                                 href="home-2.html">Home2</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="about.html">About</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="services.html">Services</a></li>
-                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="solutions.html">Treatments</a></li>
+                        <li class="nav-item"><a class="nav-link mx-1" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link mx-1" href="contact.html">Book</a></li>
                     </ul>
                     <div class="d-flex gap-2 align-items-stretch">
@@ -145,20 +145,20 @@
                     </ul>
                 </div>
                 <div class="col-lg-6">
-                    <div class="position-relative overflow-hidden rounded-4 shadow-lg mb-4">
+                    <div class="position-relative overflow-hidden rounded-4 shadow-lg mb-4 card-hover-overlay">
                         <img src="assets/images/dental-clinic-team.png" alt="Our Dental Clinic" class="img-fluid w-100"
                             style="max-height: 280px; object-fit: cover;">
                         <div class="position-absolute bottom-0 start-0 w-100 p-4"
-                            style="background: linear-gradient(transparent, rgba(0,0,0,0.80));">
-                            <h3 class="text-white fw-bold mb-1">Clinic Statistics</h3>
+                            style="background: linear-gradient(180deg, rgba(15, 23, 42, 0.2) 0%, rgba(15, 23, 42, 0.95) 100%); backdrop-filter: blur(2px);">
+                            <h3 class="text-white fw-bold mb-2">Clinic Statistics</h3>
                             <div class="d-flex gap-4">
                                 <div>
-                                    <h2 class="mb-0 fw-bold text-gradient">15K+</h2>
-                                    <small class="text-white-50">Patients Treated</small>
+                                    <h2 class="mb-0 fw-bold text-white fs-3">15K+</h2>
+                                    <small class="text-white fw-medium">Patients Treated</small>
                                 </div>
                                 <div>
-                                    <h2 class="mb-0 fw-bold text-gradient">99.8%</h2>
-                                    <small class="text-white-50">Satisfaction Rate</small>
+                                    <h2 class="mb-0 fw-bold text-white fs-3">99.8%</h2>
+                                    <small class="text-white fw-medium">Satisfaction Rate</small>
                                 </div>
                             </div>
                         </div>
@@ -213,11 +213,6 @@
         <!-- Section: Security First & Development Workflow -->
         <section class="py-4 mb-4 overflow-hidden">
             <div class="container text-center">
-                <div class="mb-5">
-                    <img src="assets/images/security.png" alt="Sterilization Lab Illustration"
-                        class="img-fluid rounded-4 shadow-lg border border-secondary"
-                        style="max-height: 500px; object-fit: cover; width: 100%;">
-                </div>
                 <div class="row g-5 text-center">
                     <div class="col-lg-6">
                         <div class="h-100">
@@ -384,12 +379,12 @@
                 <!-- Treatment image cards -->
                 <div class="row g-4">
                     <div class="col-md-4">
-                        <div class="card border-secondary bg-body-surface overflow-hidden h-100 shadow-sm">
+                        <div class="card border-secondary bg-body-surface overflow-hidden h-100 shadow-sm rounded-4">
                             <img src="assets/images/success_whitening.png" alt="Whitening Results" class="card-img-top"
                                 style="height: 220px; object-fit: cover;">
                             <div class="card-body p-4">
                                 <span
-                                    class="badge bg-success bg-opacity-10 text-success border border-success mb-2">Whitening</span>
+                                    class="badge bg-primary bg-opacity-10 text-primary border border-primary mb-2 px-3 py-1 rounded-pill">Whitening</span>
                                 <h5 class="fw-bold">Laser Teeth Whitening</h5>
                                 <p class="text-muted small">Advanced cold-light laser treatment that delivers up to 10
                                     shades brighter results in a single session with zero sensitivity.</p>
@@ -398,12 +393,12 @@
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="card border-secondary bg-body-surface overflow-hidden h-100 shadow-sm">
+                        <div class="card border-secondary bg-body-surface overflow-hidden h-100 shadow-sm rounded-4">
                             <img src="assets/images/success_ortho.png" alt="Orthodontic Results"
                                 class="card-img-top" style="height: 220px; object-fit: cover;">
                             <div class="card-body p-4">
                                 <span
-                                    class="badge bg-primary bg-opacity-10 text-primary border border-primary mb-2">Orthodontics</span>
+                                    class="badge bg-primary bg-opacity-10 text-primary border border-primary mb-2 px-3 py-1 rounded-pill">Orthodontics</span>
                                 <h5 class="fw-bold">Clear Aligner Program</h5>
                                 <p class="text-muted small">Discreet and comfortable Invisalign® treatment plans
                                     customized for teens and adults, typically completed in 6–18 months.</p>
@@ -412,12 +407,12 @@
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="card border-secondary bg-body-surface overflow-hidden h-100 shadow-sm">
+                        <div class="card border-secondary bg-body-surface overflow-hidden h-100 shadow-sm rounded-4">
                             <img src="assets/images/success_pediatric.png" alt="Pediatric Dental Care"
                                 class="card-img-top" style="height: 220px; object-fit: cover;">
                             <div class="card-body p-4">
                                 <span
-                                    class="badge bg-info bg-opacity-10 text-info border border-info mb-2">Pediatrics</span>
+                                    class="badge bg-primary bg-opacity-10 text-primary border border-primary mb-2 px-3 py-1 rounded-pill">Pediatrics</span>
                                 <h5 class="fw-bold">Children's Dental Program</h5>
                                 <p class="text-muted small">Kid-friendly appointments designed to build positive dental
                                     habits early, with gentle care from our specialist pediatric team.</p>
@@ -438,7 +433,7 @@
                 <div class="col-lg-4 col-md-6">
                     <a class="navbar-brand d-flex align-items-center gap-2 fs-4 fw-bold" href="index.html"
                         style="padding: 0;">
-                        <img src="assets/logo.svg" alt="Dental Clinic Logo" width="32" height="32">
+                        <img src="assets/images/logo11.png" alt="Dental Clinic Logo" width="36" height="36" class="rounded-circle">
                         Dental Clinic
                     </a>
                     <p class="text-muted pe-lg-4 mb-4">Premium dental clinic and comprehensive oral care center
